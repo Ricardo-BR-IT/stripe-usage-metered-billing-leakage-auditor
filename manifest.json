@@ -1,0 +1,28 @@
+{
+  "slug": "stripe-usage-metered-billing-leakage-auditor",
+  "name": "Stripe Usage-Metered Billing Leakage Auditor",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • SaaS Revenue Operations",
+  "pitch_summary": "Automatically reconciles Stripe Metered Billing usage events against internal product database logs to identify and recover revenue leakage caused by dropped API events or mismatched billing cycles.",
+  "price_display": "$149/mo",
+  "actions": [
+    "audit_usage_event_discrepancy",
+    "reconcile_metered_billing_cycles",
+    "generate_revenue_leakage_report"
+  ],
+  "sample_payload": {
+    "subscription_id": "sub_1Nxyz7890",
+    "billing_cycle_anchor": 1715856000,
+    "internal_usage_count": 4520,
+    "stripe_metered_usage_count": 4485,
+    "unit_price_cents": 15,
+    "currency": "usd",
+    "reconciliation_threshold_percent": 0.05
+  },
+  "scopes": [
+    "read_write",
+    "subscriptions_read",
+    "usage_records_read"
+  ],
+  "payment_url": "https://buy.stripe.com/eVqeVfeExg8G5C4bAn9MZ17"
+}
